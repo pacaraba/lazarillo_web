@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Análisis automático de palabras, letras y personajes de Lazarillo de Tormes.">
+  <title>Análisis de Lazarillo de Tormes</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="contenedor">
+    <header class="cabecera">
+      <p class="sobretitulo">Análisis de texto</p>
+      <h1>Lazarillo de Tormes</h1>
+      <p class="introduccion">Recuento automático de palabras, letras y apariciones de personajes en <code>lazarillo_limpio.txt</code>.</p>
+    </header>
+
+    <section class="panel" aria-labelledby="titulo-resultados">
+      <div class="encabezado-panel">
+        <div>
+          <h2 id="titulo-resultados">Resultados</h2>
+          <p id="estado" class="estado" role="status" aria-live="polite">Cargando el archivo…</p>
+        </div>
+        <span id="indicador" class="indicador" aria-hidden="true"></span>
+      </div>
+
+      <div class="tabla-contenedor">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Elemento analizado</th>
+              <th scope="col" class="columna-resultado">Cantidad</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Palabras</th><td id="palabras" class="valor">—</td></tr>
+            <tr><th scope="row">Vocales</th><td id="vocales" class="valor">—</td></tr>
+            <tr><th scope="row">Consonantes</th><td id="consonantes" class="valor">—</td></tr>
+            <tr><th scope="row"><i>Lázaro</i></th><td id="lazaro" class="valor">—</td></tr>
+            <tr><th scope="row">ciego</th><td id="ciego" class="valor">—</td></tr>
+            <tr><th scope="row">clérigo</th><td id="clerigo" class="valor">—</td></tr>
+            <tr><th scope="row">arcipreste</th><td id="arcipreste" class="valor">—</td></tr>
+            <tr><th scope="row">mi mujer</th><td id="mi-mujer" class="valor">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="nota">Las búsquedas no distinguen mayúsculas de minúsculas y cuentan palabras completas.</p>
+    </section>
+
+    <footer>El archivo de texto debe estar en la misma carpeta que esta página.</footer>
+  </main>
+</body>
+</html>
